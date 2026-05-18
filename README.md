@@ -10,48 +10,31 @@ To build a career as a Data Analyst by using Excel, SQL, Python, and Power BI to
 
 **Data Analysis:** Excel, SQL, Python  
 **Visualization:** Power BI, Matplotlib, Seaborn  
-**Python Libraries:** Pandas, NumPy  
-**Business Skills:** KPI Analysis, A/B Testing, Marketing Analytics, Dashboarding  
+**Python Libraries:** Pandas, NumPy
+**Business Skills:** KPI Analysis, Dashboarding  
 **Currently Learning:** Advanced SQL, Python for Data Analysis, Power BI, Data Storytelling
 
 ## 📊 Featured Projects
 
-### 1. Excel A/B Testing Analysis
-Analyzed A/B testing data to compare two campaign versions and recommend the better-performing option using Excel-based analysis.
-
-### 2. SQL Sales Analysis
+### 1. SQL Sales Analysis
 Used SQL queries to analyze sales performance, customer behavior, revenue trends, and product-level insights.
 
-### 3. Python Data Cleaning Project
+### 2. Python Data Cleaning Project
 Cleaned raw datasets using Python, Pandas, and NumPy, and prepared the data for analysis and visualization.
 
-### 4. Power BI Sales Dashboard
+### 3. Power BI Sales Dashboard
 Built an interactive dashboard to track sales, profit, customer segments, and regional performance.
 
-### 5. Marketing Campaign Analysis
-Analyzed campaign performance, conversion rate, customer response, and ROI to support marketing decisions.
 
 ## 📚 Currently Working On
 
 - SQL business case studies
 - Python data analysis projects
 - Power BI dashboard portfolio
-- Marketing analytics projects
 
 ## 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn link here
-- Email: farhanafsar7860@gmail.com<!--
-**farhanafsar15/farhanafsar15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- LinkedIn:www.linkedin.com/in/farhan-afsar-892711296
+- Email: farhanafsar7860@gmail.com
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
